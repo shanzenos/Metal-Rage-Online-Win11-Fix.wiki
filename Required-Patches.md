@@ -8,7 +8,7 @@ This will be broken up into the application specific patches and the general cli
 * Original: 0x6C0CF
 * Patched: 0x6D000
 
-Windows 11 requires page-aligned SizeOfImage values; older versions were less restrictive.
+Windows 11 requires page-aligned SizeOfImage values.
 
 ## y0da Entry Point NOP
 * Offset: 0x19213 (RVA 0x51213)
@@ -42,7 +42,7 @@ This forces the DxDiag function to return TRUE immediately. Note: y0da does not 
 Redirect the client from mr.wasabii.com.tw to a local or private environment.
 
 Launch Parameters:
-MetalRage.exe -globalid=TW -ip=127.0.0.1 -port=9211 -age=30
+`MetalRage.exe -globalid=TW -ip=127.0.0.1 -port=9211 -age=30`
 
 Overrides:
 Set ServerIP=127.0.0.1 in both MetalRage.ini and Default.ini to ensure the internal IP (default 172.31.23.56) is fully overridden.
