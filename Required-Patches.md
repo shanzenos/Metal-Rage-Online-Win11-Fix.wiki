@@ -56,11 +56,11 @@ y0da occasionally suspends the main game thread. The custom launcher handles thi
 4. Monitors thread status:
 
 Python:
-`while process.is_running():`
-    `for thread in process.threads():`
-        `if thread.suspend_count > 0:`
-            `thread.resume()`
-    `time.sleep(1)`
+`while process.is_running():
+   for thread in process.threads():
+      if thread.suspend_count > 0:
+           thread.resume()
+             time.sleep(1)`
 
 ## Display Settings Tweak
 Windowed mode is required to prevent crashes on startup. Set StartupFullscreen=False in both [WinDrv.WindowsClient] and [SDLDrv.SDLClient] within MetalRage.ini and Default.ini.
