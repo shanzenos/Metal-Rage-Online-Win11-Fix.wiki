@@ -1,6 +1,7 @@
 The following page contains information on all the fixes to get the game running on Windows 11
 This will be broken up into the application specific patches and the general client fixes
 
+
 # Application Patches
 
 ## SizeOfImage Alignment
@@ -20,6 +21,8 @@ This fixes a Windows 11-specific branch that skips the 32-byte XOR decryption lo
 ## NRV Decompressor Address
 * y0da's NRV decompressor hardcodes a source address between 0x10000 and 0x3FFFFF.
 * Windows 11 WoW64 reserves this range. The launcher must pre-allocate a decompression buffer at ImageBase - 0x4000 prior to execution.
+
+
 
 # General Game Client Fixes
 
