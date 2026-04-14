@@ -6,7 +6,7 @@
 * Anti-Debug: Checks BeingDebugged, IsDebuggerPresent, and ProcessDebugPort.
 * Thread Ops: High-frequency NtQueryInformationThread calls (~230k/2min).
 
-(Do not terminate y0da's monitor threads; game code relies on runtime services in the .Jeus section.)
+(Do not terminate y0da's monitor threads, the game code relies on runtime services)
 
 ## Themida Protection
 ZNetwork.dll is protected by two Themida versions (2009 and 2010), handling import virtualization and code integrity. This prevents ws2_32.dll proxying and standard injection techniques.
