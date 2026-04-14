@@ -6,7 +6,7 @@ This Wiki will compile documentation regarding the Metal Rage Online Game client
 
 ## Client Patch Breakdown
 * [Required Patches](https://github.com/shanzenos/Metal-Rage-Online-Win11-Fix/wiki/Required-Patches#application-patches)
-* [Protection Layers](LINK)
+* [Protection Layers](https://github.com/shanzenos/Metal-Rage-Online-Win11-Fix/wiki/Protection-Layers)
 
 ## References & Tools
 * [Client Archive](https://archive.org/details/metal-rage-online-client)
