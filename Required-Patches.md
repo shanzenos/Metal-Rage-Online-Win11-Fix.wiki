@@ -64,4 +64,6 @@ Python:
              time.sleep(1)`
 
 ## Display Settings Tweak
-Windowed mode is required to prevent crashes on startup. Set StartupFullscreen=False in both [WinDrv.WindowsClient] and [SDLDrv.SDLClient] within MetalRage.ini and Default.ini.
+Windowed mode is required to prevent crashes on startup. 
+
+Set `StartupFullscreen=False` in both `[WinDrv.WindowsClient]` and `[SDLDrv.SDLClient]` within `MetalRage.ini` and `Default.ini` Within the client.
