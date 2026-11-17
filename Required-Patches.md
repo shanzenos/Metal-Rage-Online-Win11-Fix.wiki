@@ -22,6 +22,10 @@ This fixes a Windows 11-specific branch that skips the 32-byte XOR decryption lo
 * y0da's NRV decompressor hardcodes a source address between 0x10000 and 0x3FFFFF.
 * Windows 11 WoW64 reserves this range. The launcher must pre-allocate a decompression buffer at ImageBase - 0x4000 prior to execution.
 
+## TLS Callback Skips
+* y0da registers two TLS callbacks (0x1095112D and 0x10951159) which cause an access violation at address 0x0 to 0x3.
+* This causes the client to freeze up, hang or delay loading times.
+* Set the TLS directory's `AddressOfCallBacks` to 0 to skip these, and store callback 2 (0x5A bytes at file offset 0x19159) pre-decoded.
 
 
 # General Game Client Fixes
